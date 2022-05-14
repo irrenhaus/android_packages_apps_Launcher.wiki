@@ -1,0 +1,1 @@
+https://github.com/irrenhaus/android_packages_apps_Launcher.wiki.git
